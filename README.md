@@ -31,7 +31,7 @@ pnpm hardhat node
 # 2. deploy both contracts (first run; subsequent runs reuse the deployment)
 pnpm hardhat ignition deploy ignition/modules/NftMarketplace.ts --network localhost
 
-# 3. export addresses + ABIs to the frontend (writes ../nft-frontend/lib/contracts.generated.ts)
+# 3. export addresses + ABIs to the frontend (writes ../nft-marketplace-frontend/lib/contracts.generated.ts)
 pnpm hardhat run scripts/export-contracts.ts
 
 # 4. seed a few listings so the market is not empty
