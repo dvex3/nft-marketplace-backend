@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "hardhat-toolbox-mocha-ethers": {
+      "commit": "82b03134399cc88a45191179ce15a9b6f841d4d3",
+      "computedHash": "5d3b715571b34fc776365005f02e54aaca69130aa8409377c59620e531250809",
+      "skillPath": "skills/hardhat-toolbox-mocha-ethers/SKILL.md",
+      "source": "NomicFoundation/hardhat-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
